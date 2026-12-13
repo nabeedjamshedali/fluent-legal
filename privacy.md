@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Fluent Privacy Policy
 
-**Effective date:** 14 October 2026
+**Effective date:** 13 December 2026
 
 This policy explains what the Fluent app ("Fluent", "we", "us") collects, why,
 who it is shared with, and the choices you have. Fluent is operated by
@@ -22,7 +22,10 @@ Talha Hussain, Pakistan. Contact: **talhatechwith@gmail.com**.
 - The answers you give when setting up Fluent:
   - the language and accent you are learning, and your level;
   - your goals, preferred speaking style and daily goal;
-  - your coach's name.
+  - your coach's name;
+  - optionally, where you heard about Fluent. If you choose "Somewhere else",
+    you can type a short answer (up to 40 characters). Please do not type
+    personal details there.
 - Your progress: lessons completed, practice time, XP, streaks, scores, the
   words and sounds you find hard, and the topics of your recent lessons.
 
@@ -37,8 +40,9 @@ Talha Hussain, Pakistan. Contact: **talhatechwith@gmail.com**.
 **Usage and diagnostics**
 - App usage events, such as sign-in method, onboarding steps, lessons started
   and completed, scores and paywall views. They are collected through Google
-  Firebase Analytics and PostHog, linked to your account ID. PostHog does not
-  record your screen or your voice.
+  Firebase Analytics and PostHog, linked to your account ID. PostHog also
+  holds your sign-in email address, so we can find your account when you
+  contact us. PostHog does not record your screen or your voice.
 - Crash reports through Firebase Crashlytics. These include device type,
   operating system version and your account ID, so crashes can be fixed.
 
